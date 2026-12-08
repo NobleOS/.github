@@ -1,4 +1,10 @@
-# NobleOS
+<div align="center">
+  <img src="https://github.com/NobleOS/.github/blob/main/logo.png" alt="NobleOS Logo" width="190" style="border-radius: 1.15rem;"/>
+  <br/>
+
+  <img src="https://img.shields.io/badge/license-GPL_v2-darkblue.svg" alt="License"/>
+  <img src="https://img.shields.io/badge/platform-amd64-darkslateblue.svg" alt="Platform"/>
+</div>
 
 NobleOS is an operating system compatible with Windows applications and drivers. It aims at a Windows 10-style NT base with a Windows 7 style look, for x86-64 machines with UEFI.
 
