@@ -1,0 +1,52 @@
+name: Test case
+description: A program or steps that behave differently on NobleOS than on Windows.
+labels: ["test-case", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Test cases are the most useful thing you can send us. An IASoft engineer will turn yours into an automated test and credit you in the commit.
+        Keep it as small as you can: the smallest program that shows the difference is the best.
+  - type: input
+    id: api
+    attributes:
+      label: Area or API
+      description: For example "CreateFileW with FILE_FLAG_DELETE_ON_CLOSE", "cmd.exe for loops", "registry symbolic links".
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Test program or steps
+      description: Source code of a small program (C or C++ preferred), a script, or exact steps.
+      render: c
+    validations:
+      required: true
+  - type: textarea
+    id: windows
+    attributes:
+      label: What Windows does
+      description: Output or behaviour on Windows. Say which version and build (winver).
+    validations:
+      required: true
+  - type: textarea
+    id: nobleos
+    attributes:
+      label: What NobleOS does
+      description: Output or behaviour on NobleOS, and the build you tested.
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: Credit
+      description: The name (and optionally address) to credit in the commit's Test-case-by line. Leave empty for none.
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Terms
+      options:
+        - label: I wrote this test case myself. It isn't copied or derived from leaked or other non-public Microsoft source code.
+          required: true
+        - label: I agree that it may be included in NobleOS under the licence of the repository it goes into.
+          required: true

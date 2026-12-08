@@ -1,0 +1,42 @@
+name: Bug report
+description: Something in NobleOS doesn't work, crashes or looks wrong.
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this. For a security problem, don't use this form: follow SECURITY.md instead.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Boot the image in QEMU with OVMF
+        2. Run ...
+    validations:
+      required: true
+  - type: input
+    id: build
+    attributes:
+      label: Build
+      description: The build name or commit you tested (shown in About NobleOS, or the ISO file name).
+    validations:
+      required: true
+  - type: input
+    id: machine
+    attributes:
+      label: Machine
+      description: Virtual machine (which one, and its settings) or real hardware (model).
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs and screenshots
+      description: Serial or debug log, crash screen, screenshots. Paste text rather than pictures of text where you can.
+      render: text
