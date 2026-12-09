@@ -61,7 +61,7 @@ If you're unsure whether something is allowed, don't do it, and ask in the pull 
 - The engineer who runs a Claude session is accountable for what it produces, as if they had written it.
 - Commits Claude wrote, fully or partly, carry `Co-Authored-By: Claude <model> <noreply@anthropic.com>`, naming the model. This is how the AI-Human-Map counts them. Leaving it out is treated like any other false record.
 - Only Claude acts as an engineer. Claude may hand legwork, including writing code, to another model, and then reviews the result. Those commits also carry `Assisted-by: <model> (<tool>)`, for example `Assisted-by: Gemini 4 Hydrogen (agy)`. The AI-Human-Map counts their lines as Claude's and lists how many commits each model assisted with.
-- Another model never appears as an author or `Co-Authored-By`, and `Assisted-by:` is only valid together with Claude's trailer. CI rejects commits that break either rule.
+- Another model never appears as an author or `Co-Authored-By`; it's named only in `Assisted-by:`, next to Claude's trailer. CI rejects an `Assisted-by:` on a commit with no AI author or co-author, and any commit that names someone it doesn't recognise.
 
 ### Commits
 
