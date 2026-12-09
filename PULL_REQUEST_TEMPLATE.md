@@ -19,4 +19,4 @@
 - [ ] Security impact considered (input from user mode or the network, sizes, lifetimes, privileges)
 - [ ] Commits carry `Co-Authored-By: Claude ...` where Claude wrote any of the code
 - [ ] Mechanical commits carry a `Mechanical:` trailer and are listed in `.git-blame-ignore-revs`
-- [ ] Clean-room: nothing derived from non-public Microsoft source code
+- [ ] Clean-room: nothing derived from non-public Microsoft source code, from reverse-engineering Windows binaries, or copied from Windows resources (see CONTRIBUTING.md, Clean-room rules)

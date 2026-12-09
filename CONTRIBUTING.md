@@ -36,7 +36,25 @@ Sign off each commit (`git commit -s`). This adds a `Signed-off-by:` line, which
 - **Builds and passes the test gate.** No commit on `main` breaks the build or adds a test failure that isn't on the known-failures list.
 - **Ships with tests and evidence:** a new or updated test, plus logs, or a comparison with real Windows where behaviour matters. Put the evidence in the pull request.
 - **Is reviewed.** Once IASoft has two or more engineers on NobleOS, every pull request needs approval from an engineer who isn't its author. Until then, the author works through the pull request checklist and records the result in the description.
-- **Is clean-room.** Use public documentation, published books, and black-box testing of Windows. Never use leaked or otherwise non-public Microsoft source code, and never ask Claude to reproduce Windows source code. Code that has been derived from such source must not be committed, even partly.
+- **Is clean-room.** Use public documentation, published books, and black-box testing of Windows. Never use leaked or otherwise non-public Microsoft source code, and never ask Claude to reproduce Windows source code. Code that has been derived from such source must not be committed, even partly. See [Clean-room rules](#clean-room-rules).
+
+### Clean-room rules
+
+We keep reference copies of Windows (Windows 7, Windows 10) **only to observe how they behave and look**. These rules apply to IASoft engineers, to Claude, and to every model doing legwork for Claude; each agent brief that touches Windows behaviour or UI design repeats them.
+
+Allowed:
+- Running Windows, in a VM or on hardware, and comparing behaviour, output and API results with NobleOS.
+- Writing test programs that run on both and record the differences.
+- Looking at the Windows 7 interface to get a feel for it. NobleOS's look is designed and drawn from scratch from what we observe.
+- Reading public documentation and published books. Our headers and code are still written by us, not copied from the Windows SDK.
+
+Not allowed:
+- Disassembling, decompiling, or stepping through the code of Windows binaries in a debugger.
+- Patching Windows binaries.
+- Copying or extracting anything from Windows into NobleOS: icons, bitmaps, themes, sounds, fonts, strings, dialogs or other resources.
+- Leaked or otherwise non-public Microsoft source code or documents, or anything derived from them.
+
+If you're unsure whether something is allowed, don't do it, and ask in the pull request or issue first.
 
 ### Working with Claude
 
