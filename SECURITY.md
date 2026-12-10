@@ -6,7 +6,7 @@ NobleOS is pre-release software. Don't use it where security matters yet. We sti
 
 **Don't open a public issue.** Report it privately through GitHub:
 
-1. Open the affected repository (`nobleos`, `nobleos-kernel`, `nobleos-sdk` or `nobleos-wine`). If you aren't sure which one, use `nobleos`.
+1. Open the [`nobleos`](https://github.com/NobleOS/nobleos) repository.
 2. Go to **Security → Report a vulnerability**.
 
 Please include:
@@ -45,7 +45,7 @@ These security boundaries are in scope:
 An administrator getting into the kernel is out of scope for now, because NobleOS doesn't enforce driver signing yet.
 
 Code from other projects:
-- **Wine-derived code** (`nobleos-wine`): report it to us. If the bug is also in upstream Wine, we coordinate with the Wine project.
+- **Wine-derived code**: report it to us. If the bug is also in upstream Wine, we coordinate with the Wine project.
 - **Other third-party code** (ACPICA, FreeType, Mesa, ...): report it to us. We'll coordinate with the upstream project.
 
 Out of scope: bugs that need physical access to an unlocked machine, social engineering, and findings from automated scanners with no demonstrated impact.
